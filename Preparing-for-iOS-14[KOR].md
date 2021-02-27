@@ -15,7 +15,7 @@ iOS 14이상에서는 IDFA에 엑세스 하기 위해 사용자로부터 앱 추
 <string>개인 맞춤 광고를 제공하는데 사용됩니다.</string>
 ```
 #### 승인 요청을 위한 팝업 호출
-BidmadPlugin [ATTrackingManager requestTrackingAuthorizationWithCompletionHandler]에 대한 Wrapper Function을 제공합니다.
+BidmadPlugin [ATTrackingManager requestTrackingAuthorizationWithCompletionHandler]에 대한 Wrapper Function을 제공합니다.<br>
 사용자가 앱 추적 투명성 승인에 동의하는 경우 광고 요청에 IDFA를 사용할 수 있도록 광고를 로드하기 전 팝업에 대한 콜백 처리를 완료해야합니다.
 ```cpp
     BidmadCommon.reqAdTrackingAuthorization(adTrackingAuthCallback);

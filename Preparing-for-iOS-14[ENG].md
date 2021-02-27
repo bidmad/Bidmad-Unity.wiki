@@ -15,7 +15,7 @@ On iOS 14 and higher, access to IDFA requires app tracking transparency approval
 <string>Used to provide personalized advertising.</string>
 ```
 #### Popup call to request approval
-BidmadPlugin provides a wrapper function for [ATTrackingManager requestTrackingAuthorizationWithCompletionHandler].
+BidmadPlugin provides a wrapper function for [ATTrackingManager requestTrackingAuthorizationWithCompletionHandler].<br>
 If the user agrees to the app tracking transparency approval, you must complete the callback processing for the popup before loading the ad so that IDFA can be used for ad requests.
 ```cpp
     BidmadCommon.reqAdTrackingAuthorization(adTrackingAuthCallback);

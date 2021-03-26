@@ -164,9 +164,9 @@
     <tr>
       <td>고객지원</td>
       <td>고객 지원 요청 시 사용자가 생성한 데이터</td>
-      <td align="center">O</td>
-      <td>Ad Network</td>
-      <td>Tapjoy 오퍼월 광고 사용자 한정</td>
+      <td align="center">X</td>
+      <td></td>
+      <td></td>
     </tr>
     <tr>
       <td>기타 사용자 콘텐츠</td>
@@ -218,9 +218,9 @@
     <tr>
       <td>구입 내역</td>
       <td>계정 또는 개인의 구입 항목 또는 구입 경향</td>
-      <td align="center">O</td>
-      <td>Ad Network</td>
-      <td>Tapjoy 광고 한정으로 CPA 오퍼 전환 광고 대한 정보 수집</td>
+      <td align="center">X</td>
+      <td></td>
+      <td></td>
     </tr>
     <tr>
       <th colspan=5 align="left">12. 사용 데이터</th>

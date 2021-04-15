@@ -109,7 +109,7 @@ private void ConsentFormLoadFailureCallback(string errorLog) {
 iOS: <UMP SDK> To enable debug mode for this device, set: UMPDebugSettings.testDeviceIdentifiers = @[ @"테스트 디바이스 고유 ID" ];
 AOS: UserMessagingPlatform: Use new ConsentDebugSettings.Builder().addTestDeviceHashedId("테스트 디바이스 해시 ID") to set this as a debug device.
 ```
-3. 주어진 테스트 디바이스 고유 ID 혹은 테스트 디바이스 해시 ID를 삽입한 다음 코드를 초기 세팅에 포함시키십시오 
+3. 주어진 테스트 디바이스 고유 ID 혹은 테스트 디바이스 해시 ID를 삽입한 다음 코드를 초기 세팅에 포함시키십시오 <br>
 · void setDebug(string testDeviceId, bool isEEA)
 ```cpp
 gdprGoogle.setDebug("테스트 디바이스 고유 ID", true);

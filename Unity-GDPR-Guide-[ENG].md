@@ -109,7 +109,7 @@ private void ConsentFormLoadFailureCallback(string errorLog) {
 iOS: <UMP SDK> To enable debug mode for this device, set: UMPDebugSettings.testDeviceIdentifiers = @[ @"Test Device Unique ID" ];
 AOS: UserMessagingPlatform: Use new ConsentDebugSettings.Builder().addTestDeviceHashedId("Test-Device-Hashed-ID") to set this as a debug device.
 ```
-3. Insert the Test Device Unique ID or Test-Device-Hashed-ID to the following code and include the code in your initial settings explained above. 
+3. Insert the Test Device Unique ID or Test-Device-Hashed-ID to the following code and include the code in your initial settings explained above. <br>
 · void setDebug(string testDeviceId, bool isEEA)
 ```cpp
 gdprGoogle.setDebug("Test Device Unique ID", true);
@@ -125,13 +125,13 @@ The GDPR Interface provided by Bidmad delivers the result of user consent to eac
 
 If you want to use the GDPR Interface, develop a pop-up to obtain user consent and then call the GDPR Interface according to the pop-up result.
 
-#### GDPR Consent Status and Europe Area Setting
+#### GDPR Consent Status and Europe Area Setting <br>
 · void setGdprConsent(bool consent, bool useArea)
 ```cpp
 BidmadCommon.setGdprConsent(true, true);
 ```
 
-#### Getting GDPR Setting Value
+#### Getting GDPR Setting Value <br>
 · int getGdprConsent(bool useArea)
 ```cpp
 int consentResult = BidmadCommon.getGdprConsent(true)

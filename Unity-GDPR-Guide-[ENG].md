@@ -110,6 +110,7 @@ iOS: <UMP SDK> To enable debug mode for this device, set: UMPDebugSettings.testD
 AOS: UserMessagingPlatform: Use new ConsentDebugSettings.Builder().addTestDeviceHashedId("Test-Device-Hashed-ID") to set this as a debug device.
 ```
 3. Insert the Test Device Unique ID or Test-Device-Hashed-ID to the following code and include the code in your initial settings explained above. <br>
+
 · void setDebug(string testDeviceId, bool isEEA)
 ```cpp
 gdprGoogle.setDebug("Test Device Unique ID", true);

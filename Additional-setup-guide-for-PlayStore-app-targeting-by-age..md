@@ -12,6 +12,6 @@ App target audience: All users or users under the age of 13
 ---
 
 Networks that are not authorized for child users may not be used if they include children under the age of 13.<br>
-Unauthorized networks are included in the Bidmad FNC Adapter, so exclude the fncNetwork-adapter from assets > Plugins > Android > bidmad > bidmad.gradle.
+Not certified networks are included in the Bidmad FNC Adapter, so remove the fncNetwork-adapter from assets > Plugins > Android > bidmad > bidmad.gradle.
 
 ![example](https://i.imgur.com/uEq2CK1.png)

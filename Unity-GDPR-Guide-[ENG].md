@@ -141,8 +141,8 @@ int consentResult = BidmadCommon.getGdprConsent(true)
 
 #### GDPR Setting Values (Int)
 ```cpp
-동의 = 1,
-비동의 = 0,
-알수없음 = -1,
-필요없음 = -2
+YES = 1,
+No = 0,
+UNKNOWN = -1,
+UNUSE = -2
 ```

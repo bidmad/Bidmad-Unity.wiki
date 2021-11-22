@@ -69,20 +69,20 @@ private void ConsentFormLoadSuccessCallback() {
     } else if (gdprGoogle.getConsentStatus() == 0) {
         Debug.Log("ConsentStatusUnknown");
         
-    // GDPR 동의를 이미 받은 상태입니다.
+    // GDPR 동의가 필요 없는 상태입니다.
     } else if (gdprGoogle.getConsentStatus() == 2) {
         Debug.Log("ConsentStatusNotRequired");
         
-    // GDPR 동의가 필요 없는 상태입니다.
+    // GDPR 동의를 이미 받은 상태입니다.
     } else if (gdprGoogle.getConsentStatus() == 3) {
         Debug.Log("ConsentStatusObtained");
     }
 }
 ```
 
-#### 4. 동의 팝업 폼 결과 확인
+#### 4. 동의 팝업 폼 닫힘 확인
 ```cpp
-// 사용자와의 상호작용이 끝나고 결과를 보내는 콜백. formError가 null 일 경우, 동의 혹은 미동의 수신을 성공했음을 뜻합니다. 
+// 사용자와의 상호작용이 끝난 후 Form이 닫혔음을 알리는 콜백.
 private void ConsentFormDismissedCallback(string errorLog) {
     Debug.Log("ConsentFormDismissedCallback: " + errorLog);
 }
@@ -123,7 +123,8 @@ Google(Admob / Admanager)를 제외한 타 Ad Network에서 제공하는 GDPR In
 타 Ad Network에서는 광고 요청 시 사용자 동의 결과(동의 / 비동의)에 대한 값을 SDK에 전달하도록 Interface가 구성되어 있으며<br>
 Bidmad에서 제공하는 GDPR Interface는 사용자 동의 결과를 각 Ad Network의 SDK에 전달하는 역할을 수행합니다.<br>
 
-GDPR Interface를 사용하고자 하시는 경우 사용자 동의를 받기 위한 팝업을 개발 하신 후 팝업 결과에 따라 GDPR Interface를 호출바랍니다.
+GDPR Interface는 사용자 동의를 받기 위한 별도 팝업을 개발이 필요하며, 팝업 결과에 따라 GDPR Interface를 호출바랍니다.<br>
+*Google GDPR Interface를 사용할 수 없는 경우에 해당 인터페이스를 사용 바랍니다.
 
 #### GDPR 동의 세팅 및 GDPR 유럽 지역 세팅 
 · void setGdprConsent(bool consent, bool useArea)

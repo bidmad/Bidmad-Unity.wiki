@@ -11,6 +11,11 @@ Bidmad Plugin은 기본적으로 공인되지 않은 네트워크를 포함하�
 ---
 
 13세 미만의 어린이가 포함된 경우 어린이 사용자 대상으로 공인되지 않은 네트워크를 사용할 수 없습니다.<br>
-공인되지 않은 네트워크는 Bidmad FNC Adapter에 포함되어있으므로 assets > Plugins > Android > bidmad > bidmad.gradle에서 fncNetwork-adapter를 제외하세요.
+
+**2.18.0 이전 버전**을 사용하시는 경우 assets > Plugins > Android > bidmad > bidmad.gradle에서 fncNetwork-adapter를 제외하세요.
 
 ![example](https://i.imgur.com/uEq2CK1.png)
+
+**2.18.0 버전**부터는 assets > Bidmad > Editor > OBHDependencies.xml에서 fncNetwork-adapter를 제외하세요.
+
+![example](https://i.imgur.com/vrlvdn0.png)

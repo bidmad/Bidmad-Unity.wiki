@@ -19,7 +19,7 @@ Also, it is recommended to use hashing of SHA256 or higher when configuring the 
 Configure the CUID before calling the load function and set it through the setCUID function.<br>
 setCUID is provided in each ad type class. For details, check [Reference](https://github.com/bidmad/Bidmad-Unity/blob/master/README-EN.md#4-Plugin-Function).
 
-- Example
+- Example 1 (2.X.X Ver ) 
 
 ```cpp
     BidmadReward reward = new BidmadReward("YOUR ZONE ID");
@@ -31,6 +31,24 @@ setCUID is provided in each ad type class. For details, check [Reference](https:
     }
 
     reward.setCUID(stringBuilder.ToString());
+
+    reward.load();
+```
+
+- Example 2 (3.X.X Ver ) <br>
+	You can use Cuid value as User identifier in the server-side callback.
+
+```cpp
+    BidmadReward reward = new BidmadReward("YOUR ZONE ID");
+    SHA256 sha = new SHA256Managed();
+    byte[] hash = sha.ComputeHash (Encoding.ASCII.GetBytes("CUIDTEXT"));
+    StringBuilder stringBuilder = new StringBuilder();
+    foreach (byte b in hash) {
+        stringBuilder.AppendFormat ("{0:x2}", b);
+    }
+	
+	// BidmadCommon.setUseServerSideCallback(true); (Optional)
+    BidmadCommon.setCuid(stringBuilder.ToString());
 
     reward.load();
 ```
